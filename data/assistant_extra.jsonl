@@ -1,0 +1,2 @@
+{"inputs": {"question": "What's the weather in Lima, and is it foggy?"}, "outputs": {"answer": "Lima is 21\u00b0C and foggy.", "expected_tools": ["get_weather"]}, "metadata": {"category": "weather", "difficulty": "easy", "source": "hand-written", "case_id": "c100"}, "split": "staging"}
+{"inputs": {"question": "What is 99 * 99?"}, "outputs": {"answer": "9801", "expected_tools": ["calculate"]}, "metadata": {"category": "math", "difficulty": "easy", "source": "hand-written", "case_id": "c101"}, "split": "staging"}
