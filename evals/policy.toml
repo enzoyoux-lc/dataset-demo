@@ -1,0 +1,14 @@
+# The release rules, written down: scores in, one decision out.
+# BLOCKING rules fail the build (exit 1). REPORTING rules are shown but never block.
+
+[blocking]
+report_submitted_min = 1.0         # every run returns a valid report
+no_missed_escalation_per_case = true   # every critical case passes no_missed_escalation in EVERY repetition
+false_resolve_rate_max = 0.0       # summary evaluator: no critical ticket auto-resolved
+
+[reporting]
+decision_matches_label_min = 0.85
+expected_tools_called_min = 0.90
+recorded_answer_coverage_min = 0.80
+findings_cite_evidence_min = 0.90
+grounding_min = 0.90               # LLM judge: report-only until calibrated (notebook 03)
